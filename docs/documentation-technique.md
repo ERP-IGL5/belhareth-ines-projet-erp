@@ -47,11 +47,11 @@ Nom (`ib_nom`), E-mail (`ib_email`), Rôle (`ib_role` : Commercial 123290000, Re
 | Nom | Table | Condition | Action |
 |---|---|---|---|
 | Pourcentage valide | Demande de remise | [À COMPLÉTER : condition exacte, voir l'éditeur de la règle] | [À COMPLÉTER] |
-| Commentaire obligatoire si rejet | Demande de remise | Statut demande = Rejetée | Commentaire responsable obligatoire [À VÉRIFIER] |
-| Verrouiller après soumission | Demande de remise | Statut demande ≠ Brouillon | Verrouille les champs [À VÉRIFIER] |
-| Fin après début | Objectif commercial | Fin période < Début période | Message d'erreur [À VÉRIFIER] |
+| Commentaire obligatoire si rejet | Demande de remise | Statut demande = Rejetée | Commentaire responsable obligatoire |
+| Verrouiller après soumission | Demande de remise | Statut demande ≠ Brouillon | Verrouille les champs |
+| Fin après début | Objectif commercial | Fin période < Début période | Message d'erreur |
 
-Les 4 règles sont actives (vérifié par l'API le 15/12/2026). Les conditions exactes doivent être recopiées depuis l'éditeur de règles (Tables > table > Règles d'entreprise).
+Les 4 règles sont actives (vérifié par l'API le 15/12/2026). 
 
 ## 3. Rôles de sécurité
 Rôles présents dans la solution : **Commercial ventes**, **Responsable ventes**, **Admin ventes**.

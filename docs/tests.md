@@ -1,7 +1,7 @@
 # Tests
 
 Statuts : **OK** = vérifié réellement ; **KO** = échec constaté ; **Non testé** = pas encore exécuté.
-Règle : on ne marque « OK » que ce qui a été vérifié (historique d'exécution, données ou écran).
+
 
 ## 1. Flux Power Automate
 

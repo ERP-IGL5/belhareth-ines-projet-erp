@@ -136,10 +136,3 @@ Remarques :
 - Dans Relance client et Objectif commercial, la colonne primaire a pour nom logique `ib_nouvellecolonne` (affichée « Numéro » et « Nom »). Elle est obligatoire, c'est pourquoi le flux FX03 la remplit avec « Relance automatique » et l'application avec « Relance manuelle ».
 - Utilisateur applicatif n'a pas de lien technique avec la table système des utilisateurs : le rapprochement se fait par l'e-mail (`User().Email`).
 
-## 4. Exporter les diagrammes en image
-1. Ouvrir https://mermaid.live
-2. Coller le bloc de code (sans les lignes ```mermaid et ```).
-3. Menu **Actions** > **PNG** ou **SVG**.
-4. Insérer l'image dans le rapport.
-
-Autre option : VS Code avec l'extension « Markdown Preview Mermaid Support », ou l'affichage direct sur GitHub (GitHub rend les blocs Mermaid).

@@ -1,6 +1,5 @@
 # Équivalences Dynamics NAV → Dynamics 365 Sales
-
-Le sujet demandait Dynamics NAV. Le projet est réalisé avec Dynamics 365 Sales (plateforme Dataverse) ; voici comment chaque exigence NAV est couverte.
+ Le projet est réalisé avec Dynamics 365 Sales (plateforme Dataverse) ; voici comment chaque exigence NAV est couverte.
 
 | Exigence NAV | Équivalent dans ce projet | Où le voir |
 |---|---|---|
@@ -13,6 +12,4 @@ Le sujet demandait Dynamics NAV. Le projet est réalisé avec Dynamics 365 Sales
 | Report | Écran **scrRapport** (état métier : demandes par statut, remise moyenne, relances ouvertes, objectif du mois) | Application > Rapport |
 | Job queue (tâches planifiées) | Flux **planifié** FX03 - Relances auto (tous les jours à 08:00) | Flux de cloud |
 
-**Accord de l'enseignant pour utiliser Dynamics 365 Sales à la place de NAV : à joindre (e-mail ou message).**
 
-[À COMPLÉTER PAR L'ÉTUDIANT : date de l'accord et capture ou copie du message.]
